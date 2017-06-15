@@ -40,7 +40,7 @@ Returns all available conflict displacement data
 
 `year` The year of the records (default all years, it also accept ranges)
 
-`range` When set to `1` the API expect multiple `year` values and returns records below to the year range
+`range` When set to 1 the API expects multiple year values and returns records below to the year range
 
 `limit` Limit the number of records returned by the endpoint
 
@@ -64,7 +64,7 @@ Returns all available disaster displacement data by event and includes hazard ty
 
 `year` The year of the records (default all years, it also accept ranges)
 
-`range` When set to `1` the API expect multiple `year` values and returns records below to the year range
+`range` When set to 1 the API expects multiple year values and returns records below to the year range
 
 `limit` Limit the number of records returned by the endpoint
 
@@ -82,7 +82,7 @@ Returns all available displacement data for both disaster and conflict by year a
 
 `year` The year of the records (default all years, it also accept ranges)
 
-`range` When set to `1` the API expect multiple `year` values and returns records below to the year range
+`range` When set to 1 the API expects multiple year values and returns records below to the year range
 
 `limit` Limit the number of records returned by the endpoint
 
