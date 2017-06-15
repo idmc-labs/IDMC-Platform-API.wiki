@@ -1,1 +1,1 @@
-IDMC data platform is a web service that provides access to IDMC internal displacement figures and analysis. These figures are the public reported figures in the latest published GRID.
+The IDMC data platform is a web service that provides access to IDMC's internal displacement figures and analysis. These figures are the publicly reported figures in the latest published Global Report on Internal Displacement (GRID).
