@@ -1,4 +1,4 @@
-The API response format is borrowed from other services, the response returns an http status and a JSON response body
+The API response format consists of an http status and a JSON response body
 
 ## http status
 
